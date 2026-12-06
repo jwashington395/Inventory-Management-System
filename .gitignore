@@ -1,0 +1,16 @@
+# Local database credentials (copy app/db_connection.example.php to create this)
+app/db_connection.php
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editors / IDEs
+.vscode/
+.idea/
+*.swp
+
+# Logs and temp files
+*.log
+*.tmp
