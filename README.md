@@ -99,8 +99,8 @@ X-API-Key: inventory-demo-key
 ## Screenshots
 
 <!-- Save screenshots in docs/screenshots/ and update the file names below -->
-![Login page](docs/screenshots/Screenshot 2026-12-05 233611.png)
-![Dashboard](docs/screenshots/Screenshot 2026-12-05 233638.png)
+![Login page](docs/screenshots/Screenshot-2026-12-05-233611.png)
+![Dashboard](docs/screenshots/Screenshot-2026-12-05-233638.png)
 
 ## Known limitations
 
